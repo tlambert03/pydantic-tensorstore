@@ -158,7 +158,7 @@ jobs:
         with:
           fetch-depth: 0
       # no moving major tag as of v3; pin the full version
-      - uses: hynek/build-and-inspect-python-package@v3.0.1
+      - uses: hynek/build-and-inspect-python-package@v3.0.2
 
   upload-to-pypi:
     name: Upload package to PyPI
